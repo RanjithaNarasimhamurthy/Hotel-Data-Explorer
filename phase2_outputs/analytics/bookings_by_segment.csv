@@ -1,0 +1,200 @@
+ym,market_segment_type,n_bookings
+2015-07,Groups,958
+2015-07,Online TA,881
+2015-07,Offline TA/TO,617
+2015-07,Direct,287
+2015-07,Corporate,27
+2015-07,Complementary,6
+2015-08,Online TA,1280
+2015-08,Groups,1142
+2015-08,Offline TA/TO,768
+2015-08,Direct,568
+2015-08,Corporate,96
+2015-08,Complementary,33
+2015-08,Undefined,2
+2015-09,Groups,1671
+2015-09,Offline TA/TO,1604
+2015-09,Online TA,1210
+2015-09,Direct,410
+2015-09,Corporate,193
+2015-09,Complementary,26
+2015-10,Offline TA/TO,1681
+2015-10,Groups,1403
+2015-10,Online TA,1222
+2015-10,Direct,390
+2015-10,Corporate,228
+2015-10,Complementary,33
+2015-11,Online TA,638
+2015-11,Offline TA/TO,519
+2015-11,Groups,462
+2015-11,Corporate,450
+2015-11,Direct,241
+2015-11,Complementary,30
+2015-12,Online TA,934
+2015-12,Offline TA/TO,890
+2015-12,Groups,464
+2015-12,Direct,418
+2015-12,Corporate,177
+2015-12,Complementary,37
+2016-01,Online TA,949
+2016-01,Offline TA/TO,497
+2016-01,Direct,369
+2016-01,Groups,205
+2016-01,Corporate,192
+2016-01,Complementary,36
+2016-02,Online TA,1509
+2016-02,Offline TA/TO,856
+2016-02,Groups,577
+2016-02,Direct,523
+2016-02,Corporate,395
+2016-02,Complementary,30
+2016-02,Aviation,1
+2016-03,Online TA,2282
+2016-03,Offline TA/TO,1061
+2016-03,Groups,671
+2016-03,Direct,491
+2016-03,Corporate,284
+2016-03,Complementary,32
+2016-03,Aviation,3
+2016-04,Online TA,2460
+2016-04,Offline TA/TO,1171
+2016-04,Groups,1093
+2016-04,Direct,462
+2016-04,Corporate,195
+2016-04,Aviation,25
+2016-04,Complementary,22
+2016-05,Online TA,2294
+2016-05,Groups,1206
+2016-05,Offline TA/TO,1150
+2016-05,Direct,449
+2016-05,Corporate,320
+2016-05,Complementary,30
+2016-05,Aviation,29
+2016-06,Online TA,2214
+2016-06,Offline TA/TO,1964
+2016-06,Groups,537
+2016-06,Direct,393
+2016-06,Corporate,155
+2016-06,Complementary,23
+2016-06,Aviation,6
+2016-07,Online TA,2724
+2016-07,Offline TA/TO,864
+2016-07,Direct,532
+2016-07,Groups,285
+2016-07,Corporate,144
+2016-07,Complementary,20
+2016-07,Aviation,3
+2016-08,Online TA,3378
+2016-08,Offline TA/TO,722
+2016-08,Direct,652
+2016-08,Groups,239
+2016-08,Corporate,59
+2016-08,Complementary,13
+2016-09,Online TA,2460
+2016-09,Offline TA/TO,1367
+2016-09,Groups,879
+2016-09,Direct,468
+2016-09,Corporate,175
+2016-09,Complementary,27
+2016-09,Aviation,18
+2016-10,Online TA,2840
+2016-10,Offline TA/TO,1468
+2016-10,Groups,1128
+2016-10,Direct,502
+2016-10,Corporate,200
+2016-10,Complementary,36
+2016-10,Aviation,29
+2016-11,Online TA,2277
+2016-11,Offline TA/TO,804
+2016-11,Groups,681
+2016-11,Direct,383
+2016-11,Corporate,255
+2016-11,Complementary,41
+2016-11,Aviation,13
+2016-12,Online TA,2274
+2016-12,Offline TA/TO,549
+2016-12,Direct,439
+2016-12,Groups,356
+2016-12,Corporate,188
+2016-12,Complementary,54
+2017-07,Online,187
+2017-07,Offline,167
+2017-07,Complementary,5
+2017-07,Corporate,4
+2017-08,Online,561
+2017-08,Offline,343
+2017-08,Corporate,73
+2017-08,Complementary,37
+2017-09,Offline,766
+2017-09,Online,723
+2017-09,Corporate,133
+2017-09,Complementary,27
+2017-10,Offline,1014
+2017-10,Online,770
+2017-10,Corporate,107
+2017-10,Complementary,22
+2017-11,Offline,274
+2017-11,Online,269
+2017-11,Corporate,88
+2017-11,Complementary,16
+2017-12,Online,441
+2017-12,Offline,362
+2017-12,Corporate,93
+2017-12,Complementary,32
+2018-01,Online,564
+2018-01,Offline,314
+2018-01,Corporate,106
+2018-01,Complementary,30
+2018-02,Online,1041
+2018-02,Offline,438
+2018-02,Corporate,206
+2018-02,Complementary,18
+2018-02,Aviation,1
+2018-03,Online,1627
+2018-03,Offline,538
+2018-03,Corporate,167
+2018-03,Complementary,23
+2018-03,Aviation,3
+2018-04,Online,1973
+2018-04,Offline,661
+2018-04,Corporate,65
+2018-04,Aviation,25
+2018-04,Complementary,12
+2018-05,Online,1676
+2018-05,Offline,651
+2018-05,Corporate,219
+2018-05,Aviation,29
+2018-05,Complementary,23
+2018-06,Online,1706
+2018-06,Offline,1371
+2018-06,Corporate,99
+2018-06,Complementary,21
+2018-06,Aviation,6
+2018-07,Online,1962
+2018-07,Offline,471
+2018-07,Corporate,109
+2018-07,Complementary,13
+2018-07,Aviation,2
+2018-08,Online,2343
+2018-08,Offline,397
+2018-08,Corporate,48
+2018-08,Complementary,11
+2018-09,Online,1968
+2018-09,Offline,826
+2018-09,Corporate,125
+2018-09,Complementary,25
+2018-09,Aviation,18
+2018-10,Online,2184
+2018-10,Offline,1054
+2018-10,Corporate,114
+2018-10,Aviation,29
+2018-10,Complementary,23
+2018-11,Online,1619
+2018-11,Offline,527
+2018-11,Corporate,147
+2018-11,Complementary,28
+2018-11,Aviation,12
+2018-12,Online,1600
+2018-12,Offline,354
+2018-12,Corporate,114
+2018-12,Complementary,25

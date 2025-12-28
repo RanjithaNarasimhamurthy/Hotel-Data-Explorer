@@ -1,0 +1,103 @@
+:root{
+  --bg:#0f172a;          /* slate-900 */
+  --panel:#111827;       /* gray-900 */
+  --panel-2:#0b1224;     /* deeper */
+  --text:#e5e7eb;        /* gray-200 */
+  --muted:#9ca3af;       /* gray-400 */
+  --brand:#7c3aed;       /* violet-600 */
+  --brand-2:#06b6d4;     /* cyan-500 */
+  --ok:#22c55e;          /* green-500 */
+  --warn:#ef4444;        /* red-500 */
+  --chip:#1f2937;        /* gray-800 */
+  --table-border:#1f2937;
+}
+
+* { box-sizing:border-box }
+html,body { height:100% }
+body{
+  margin:0;
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(124,58,237,.18), transparent 60%),
+    radial-gradient(1000px 520px at 100% -20%, rgba(6,182,212,.18), transparent 55%),
+    var(--bg);
+  color:var(--text);
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Apple Color Emoji","Segoe UI Emoji";
+  padding: 1.25rem;
+}
+
+/* ---------- header / hero ---------- */
+.hero{
+  display:flex; align-items:center; gap:1rem;
+  background: linear-gradient(135deg, rgba(124,58,237,.15), rgba(6,182,212,.12));
+  border:1px solid rgba(255,255,255,.06);
+  padding:1rem 1.25rem; border-radius:16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.25);
+}
+
+.hero img{
+  width:48px; height:48px; border-radius:10px; object-fit:cover;
+  border:1px solid rgba(255,255,255,.12);
+}
+
+.hero h1{ font-size:1.1rem; margin:.1rem 0 .25rem 0; font-weight:700 }
+.hero p{ margin:0; color:var(--muted); font-size:.9rem }
+
+/* ---------- cards / panels ---------- */
+.card{
+  background: linear-gradient(180deg, var(--panel), var(--panel-2));
+  border:1px solid rgba(255,255,255,.06);
+  border-radius:14px; padding:1rem;
+  box-shadow: 0 10px 25px rgba(0,0,0,.18);
+}
+
+/* ---------- toolbar / filters ---------- */
+.toolbar{ display:flex; gap:.6rem; align-items:center; flex-wrap:wrap; }
+.right{ margin-left:auto; display:flex; gap:.5rem; align-items:center }
+.muted{ color:var(--muted); font-size:.92rem; }
+
+.filters{
+  display:grid; gap:.75rem;
+  grid-template-columns: repeat(6, minmax(160px,1fr));
+}
+@media (max-width:1100px){ .filters{ grid-template-columns: repeat(3, minmax(160px,1fr)); } }
+@media (max-width:640px){ .filters{ grid-template-columns: repeat(2, minmax(140px,1fr)); } }
+
+label{ font-size:.85rem; color:var(--muted); display:flex; flex-direction:column; gap:.35rem }
+input, select, button{
+  background:#0b1224; color:var(--text); border:1px solid #1f2937;
+  border-radius:10px; padding:.55rem .7rem; font-size:.95rem;
+}
+button{ cursor:pointer; transition:transform .06s ease }
+button:hover{ transform: translateY(-1px) }
+button.primary{ background: linear-gradient(135deg, var(--brand), var(--brand-2)); border-color: transparent }
+button.secondary{ background:#0e172a }
+
+/* ---------- kpis ---------- */
+.kpis{ display:grid; grid-template-columns: repeat(3, minmax(180px,1fr)); gap:.8rem; margin:.9rem 0 }
+.kpi{ background:#0b1224; border:1px solid #1f2937; border-radius:12px; padding:.8rem }
+.kpi .label{ color:var(--muted); font-size:.85rem }
+.kpi .value{ font-weight:700; font-size:1.1rem; margin-top:.2rem }
+
+/* ---------- table ---------- */
+.table-wrap{ overflow:auto; max-height: 68vh; border:1px solid var(--table-border); border-radius:12px; }
+table{ width:100%; border-collapse: separate; border-spacing:0; }
+thead th{
+  position: sticky; top:0; z-index:2;
+  background: #0f152b;
+  border-bottom:1px solid var(--table-border);
+  padding:.6rem .7rem; text-align:left; font-weight:700; font-size:.92rem;
+}
+tbody td{
+  padding:.58rem .7rem; border-bottom:1px solid var(--table-border);
+  font-size:.92rem;
+}
+tbody tr:nth-child(even){ background: rgba(255,255,255,.02) }
+tbody tr:hover{ background: rgba(124,58,237,.08) }
+
+/* ---------- chips / badges ---------- */
+.chip{ background:var(--chip); padding:.18rem .55rem; border-radius:999px; font-size:.78rem; color:#dbeafe; border:1px solid #223; }
+.badge-ok{ background: rgba(34,197,94,.12); color:#bbf7d0; border:1px solid rgba(34,197,94,.25); border-radius:999px; padding:.12rem .5rem; font-weight:600; }
+.badge-warn{ background: rgba(239,68,68,.12); color:#fecaca; border:1px solid rgba(239,68,68,.25); border-radius:999px; padding:.12rem .5rem; font-weight:600; }
+.seg-pill{ background: rgba(124,58,237,.16); color:#ddd; border:1px solid rgba(124,58,237,.25); border-radius:999px; padding:.14rem .5rem; font-size:.78rem; }
+
+footer{ margin-top:1rem; color:var(--muted); font-size:.8rem; text-align:center }

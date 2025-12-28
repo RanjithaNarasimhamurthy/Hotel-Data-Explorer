@@ -1,0 +1,2 @@
+arrival_year_nulls,arrival_month_num_nulls,arrival_day_of_month_nulls,lead_time_nulls,stays_in_week_nights_nulls,stays_in_weekend_nights_nulls,avg_price_per_room_nulls,booking_status_int_nulls,market_segment_type_nulls,hotel_nulls,country_nulls
+0,0,0,0,0,0,0,0,0,36275,36680
